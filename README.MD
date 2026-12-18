@@ -10,13 +10,30 @@ MQTT parser helper.
 
 > How to use
 ```
-    prefix := "example"
+	prefix := "example"
 	topic := "example/value"
 	result, err := ParseTopic(prefix, topic)
 	if err != nil || result == "" {
 		t.Fatal("parse topic error")
 	}
 ```
+
+## Multi-Language Notification Helper
+
+Generate short push / in-app notification messages across 12 languages (BCP 47):
+
+```go
+import (
+	"github.com/SkycareOnskyHealth/mqtt"
+	"github.com/SkycareOnskyHealth/rbac/model"
+)
+
+// Prepare notification message
+msg := mqtt.PrepareNotificationMessage(model.BedSensorSOS, "vi-VN")
+// Output: "Phát hiện cảnh báo SOS từ thiết bị OnSky. Vui lòng kiểm tra."
+```
+
+See the detailed integration guide at [docs/NOTIFICATION_GUIDE.md](docs/NOTIFICATION_GUIDE.md).
 
 ### Installation
 

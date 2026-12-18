@@ -712,80 +712,80 @@ Tài liệu này định nghĩa định dạng thông báo rút gọn chuyên bi
 ### 2.5. SkySOSDeviceMoving (Người Dùng Đang Di Chuyển (Device Moving))
 
 - **Tiếng Anh (en-US):**
-  > `Detect user moving by OnSky Alert Pendant.`
+  > `Detect user moving - OnSky Alert Pendant`
 
 - **Tiếng Việt (vi-VN):**
-  > `Phát hiện người dùng đang di chuyển từ OnSky Alert Pendant.`
+  > `Phát hiện người dùng đang di chuyển - OnSky Alert Pendant`
 
 - **Tiếng Trung Giản thể (zh-Hans):**
-  > `检测到来自OnSky Alert Pendant的用户移动状态。`
+  > `检测到用户正在移动 - OnSky Alert Pendant`
 
 - **Tiếng Trung Phồn thể (zh-Hant):**
-  > `檢測到來自OnSky Alert Pendant的用戶移動狀態。`
+  > `檢測到用戶正在移動 - OnSky Alert Pendant`
 
 - **Tiếng Pháp (fr-FR):**
-  > `Détection de mouvements de l'utilisateur par l'OnSky Alert Pendant.`
+  > `Détection de mouvement de l'utilisateur - OnSky Alert Pendant`
 
 - **Tiếng Đức (de-DE):**
-  > `Benutzerbewegung von OnSky Alert Pendant erkannt.`
+  > `Benutzerbewegung erkannt - OnSky Alert Pendant`
 
 - **Tiếng Indonesia (id-ID):**
-  > `Mendeteksi pengguna sedang bergerak oleh OnSky Alert Pendant.`
+  > `Mendeteksi pengguna sedang bergerak - OnSky Alert Pendant`
 
 - **Tiếng Nhật (ja-JP):**
-  > `OnSky Alert Pendantが利用者の移動を検知しました。`
+  > `利用者の移動を検知しました - OnSky Alert Pendant`
 
 - **Tiếng Hàn (ko-KR):**
-  > `OnSky Alert Pendant에서 사용자의 이동이 감지되었습니다.`
+  > `사용자의 이동이 감지되었습니다 - OnSky Alert Pendant`
 
 - **Tiếng Tây Ban Nha (es-ES):**
-  > `Detección de movimiento del usuario por OnSky Alert Pendant.`
+  > `Detección de movimiento del usuario - OnSky Alert Pendant`
 
 - **Tiếng Thái (th-TH):**
-  > `ตรวจพบผู้ใช้กำลังเคลื่อนไหวโดย OnSky Alert Pendant`
+  > `ตรวจพบผู้ใช้กำลังเคลื่อนไหว - OnSky Alert Pendant`
 
 - **Tiếng Filipino (fil-PH):**
-  > `Nakakita na ang gumagamit ay kumikilos mula sa OnSky Alert Pendant.`
+  > `Nakakita na ang gumagamit ay kumikilos - OnSky Alert Pendant`
 
 ---
 
-### 2.6. SkySOSDeviceStopped (Người Dùng Đã Dừng Lại (Device Stopped))
+### 2.6. SkySOSDeviceStopped (Người Dùng Không Di Chuyển (Device Stopped))
 
 - **Tiếng Anh (en-US):**
-  > `Detect user stopped by OnSky Alert Pendant.`
+  > `Detect user not moving - OnSky Alert Pendant`
 
 - **Tiếng Việt (vi-VN):**
-  > `Phát hiện người dùng đã dừng lại từ OnSky Alert Pendant.`
+  > `Phát hiện người dùng không di chuyển - OnSky Alert Pendant`
 
 - **Tiếng Trung Giản thể (zh-Hans):**
-  > `检测到来自OnSky Alert Pendant的用户静止/停止移动状态。`
+  > `检测到用户未移动 - OnSky Alert Pendant`
 
 - **Tiếng Trung Phồn thể (zh-Hant):**
-  > `檢測到來自OnSky Alert Pendant的用戶靜止/停止移動狀態。`
+  > `檢測到用戶未移動 - OnSky Alert Pendant`
 
 - **Tiếng Pháp (fr-FR):**
-  > `Détection de l'arrêt de l'utilisateur par l'OnSky Alert Pendant.`
+  > `Détection d'absence de mouvement de l'utilisateur - OnSky Alert Pendant`
 
 - **Tiếng Đức (de-DE):**
-  > `Benutzer hat angehalten laut OnSky Alert Pendant.`
+  > `Keine Benutzerbewegung erkannt - OnSky Alert Pendant`
 
 - **Tiếng Indonesia (id-ID):**
-  > `Mendeteksi pengguna telah berhenti oleh OnSky Alert Pendant.`
+  > `Mendeteksi pengguna tidak bergerak - OnSky Alert Pendant`
 
 - **Tiếng Nhật (ja-JP):**
-  > `OnSky Alert Pendantが利用者の停止を検知しました。`
+  > `利用者が動いていないことを検知しました - OnSky Alert Pendant`
 
 - **Tiếng Hàn (ko-KR):**
-  > `OnSky Alert Pendant에서 사용자가 멈추었음을 감지했습니다.`
+  > `사용자의 움직임 없음이 감지되었습니다 - OnSky Alert Pendant`
 
 - **Tiếng Tây Ban Nha (es-ES):**
-  > `Detección de usuario detenido por OnSky Alert Pendant.`
+  > `Detección de usuario sin movimiento - OnSky Alert Pendant`
 
 - **Tiếng Thái (th-TH):**
-  > `ตรวจพบผู้ใช้หยุดเคลื่อนไหวโดย OnSky Alert Pendant`
+  > `ตรวจพบผู้ใช้ไม่เคลื่อนไหว - OnSky Alert Pendant`
 
 - **Tiếng Filipino (fil-PH):**
-  > `Nakakita na ang gumagamit ay huminto mula sa OnSky Alert Pendant.`
+  > `Nakakita na ang gumagamit ay hindi kumikilos - OnSky Alert Pendant`
 
 ---
 

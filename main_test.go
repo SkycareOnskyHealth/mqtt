@@ -123,15 +123,27 @@ func TestPrepareNotificationMessage(t *testing.T) {
 	}
 
 	enMoving := mqtt.PrepareNotificationMessage(model.SkySOSDeviceMoving, "en-US")
-	expectedEnMoving := "Detect user moving by OnSky Alert Pendant."
+	expectedEnMoving := "Detect user moving - OnSky Alert Pendant"
 	if enMoving != expectedEnMoving {
 		t.Errorf("PrepareNotificationMessage(SkySOSDeviceMoving, en-US) = %q; expected %q", enMoving, expectedEnMoving)
 	}
 
 	vnMoving := mqtt.PrepareNotificationMessage(model.SkySOSDeviceMoving, "vi-VN")
-	expectedVnMoving := "Phát hiện người dùng đang di chuyển từ OnSky Alert Pendant."
+	expectedVnMoving := "Phát hiện người dùng đang di chuyển - OnSky Alert Pendant"
 	if vnMoving != expectedVnMoving {
 		t.Errorf("PrepareNotificationMessage(SkySOSDeviceMoving, vi-VN) = %q; expected %q", vnMoving, expectedVnMoving)
+	}
+
+	enStopped := mqtt.PrepareNotificationMessage(model.SkySOSDeviceStopped, "en-US")
+	expectedEnStopped := "Detect user not moving - OnSky Alert Pendant"
+	if enStopped != expectedEnStopped {
+		t.Errorf("PrepareNotificationMessage(SkySOSDeviceStopped, en-US) = %q; expected %q", enStopped, expectedEnStopped)
+	}
+
+	vnStopped := mqtt.PrepareNotificationMessage(model.SkySOSDeviceStopped, "vi-VN")
+	expectedVnStopped := "Phát hiện người dùng không di chuyển - OnSky Alert Pendant"
+	if vnStopped != expectedVnStopped {
+		t.Errorf("PrepareNotificationMessage(SkySOSDeviceStopped, vi-VN) = %q; expected %q", vnStopped, expectedVnStopped)
 	}
 
 	// 2. Verify all 12 languages return non-empty messages for all alert types
